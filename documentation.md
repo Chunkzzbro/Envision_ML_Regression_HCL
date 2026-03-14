@@ -73,3 +73,17 @@ Sales = 5400
 - Seasonality: identifies peak/low months and day-of-week patterns
 - Promotion analysis: calculates percentage lift from promotions
 - All 6 unit tests passing
+
+## Sprint 4 — Feature Engineering
+
+### Files Modified
+- src/features/date_features.py — 7 date-derived features
+- src/features/promotion_features.py — Promo2Active flag, PromoCombo score
+- src/features/competition_features.py — CompetitionOpen months, log-transformed distance
+- tests/test_features.py — 8 unit tests
+
+### Changes Implemented
+- Date: Year, Month, Day, WeekOfYear, IsWeekend, IsMonthStart, IsMonthEnd
+- Promotion: Promo2Active (checks if current month is in PromoInterval), PromoCombo (Promo + Promo2Active)
+- Competition: CompetitionOpen (months since competitor opened), CompetitionDistanceLog (log1p transform)
+- All 8 unit tests passing

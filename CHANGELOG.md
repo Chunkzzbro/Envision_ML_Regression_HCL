@@ -23,3 +23,9 @@ Initial project structure
 - Added src/eda/seasonality_analysis.py — monthly/yearly trends + day-of-week
 - Added src/eda/promotion_analysis.py — promo vs no-promo lift analysis
 - Added tests/test_eda.py — 6 unit tests (all passing)
+
+## v0.5 — Sprint 4: Feature Engineering
+- Added src/features/date_features.py — Year, Month, Day, WeekOfYear, IsWeekend, IsMonthStart, IsMonthEnd
+- Added src/features/promotion_features.py — Promo2Active, PromoCombo
+- Added src/features/competition_features.py — CompetitionOpen (months), CompetitionDistanceLog
+- Added tests/test_features.py — 8 unit tests (all passing)

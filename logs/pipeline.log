@@ -163,3 +163,48 @@
 [2026-03-14 13:47:18,804] [eda.seasonality] [INFO] Analyzing seasonality patterns
 [2026-03-14 13:47:19,001] [eda.promotion] [INFO] Analyzing promotion impact
 [2026-03-14 13:47:19,146] [eda.promotion] [INFO] Promo lift: 46.1% (promo_avg=8487.1, no_promo_avg=5808.6)
+[2026-03-14 13:49:58,729] [ingestion.load_sales_data] [INFO] Loading sales data from c:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\train.csv
+[2026-03-14 13:49:59,589] [ingestion.load_sales_data] [INFO] Sales data loaded successfully — 1017209 rows, 9 columns
+[2026-03-14 13:50:00,622] [ingestion.load_store_data] [INFO] Loading store metadata from c:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\store.csv
+[2026-03-14 13:50:00,630] [ingestion.load_store_data] [INFO] Store data loaded successfully — 1115 rows, 10 columns
+[2026-03-14 13:50:01,417] [ingestion.merge_datasets] [INFO] Merging datasets — sales: 1017209 rows, store: 1115 rows
+[2026-03-14 13:50:01,590] [ingestion.merge_datasets] [INFO] Merge complete — 1017209 rows, 18 columns
+[2026-03-14 13:50:06,246] [ingestion.merge_datasets] [INFO] Merged dataset saved to c:\Users\NEO\Desktop\HCL Hackathon - Envision\data\interim\merged_data.csv
+[2026-03-14 13:50:06,400] [ingestion.load_sales_data] [INFO] Loading sales data from nonexistent_file.csv
+[2026-03-14 13:50:06,404] [ingestion.load_sales_data] [ERROR] Sales data file not found: nonexistent_file.csv
+[2026-03-14 13:50:06,406] [ingestion.load_store_data] [INFO] Loading store metadata from nonexistent_file.csv
+[2026-03-14 13:50:06,407] [ingestion.load_store_data] [ERROR] Store data file not found: nonexistent_file.csv
+[2026-03-14 13:50:06,634] [preprocessing.missing_values] [INFO] Handling missing values — shape: (1017209, 18)
+[2026-03-14 13:50:06,984] [preprocessing.missing_values] [INFO] Missing values handled — remaining nulls: 0
+[2026-03-14 13:50:07,428] [preprocessing.closed_store_filter] [INFO] Filtered closed/zero-sales stores — removed 172871 rows, 844338 remaining
+[2026-03-14 13:50:07,647] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
+[2026-03-14 13:50:10,090] [eda.sales_distribution] [INFO] Generating sales distribution plot
+[2026-03-14 13:50:10,415] [eda.sales_distribution] [INFO] Sales stats: mean=6956.0, median=6369.0, std=3103.8
+[2026-03-14 13:50:11,904] [eda.promotion] [INFO] Analyzing promotion impact
+[2026-03-14 13:50:12,205] [eda.promotion] [INFO] Promo lift: 38.8% (promo_avg=8228.7, no_promo_avg=5929.8)
+[2026-03-14 13:50:22,026] [eda.sales_distribution] [INFO] Generating sales distribution plot
+[2026-03-14 13:50:22,325] [eda.sales_distribution] [INFO] Sales stats: mean=6956.0, median=6369.0, std=3103.8
+[2026-03-14 13:50:23,541] [eda.seasonality] [INFO] Analyzing seasonality patterns
+[2026-03-14 13:50:42,795] [eda.sales_distribution] [INFO] Generating sales distribution plot
+[2026-03-14 13:50:43,282] [eda.sales_distribution] [INFO] Sales stats: mean=6956.0, median=6369.0, std=3103.8
+[2026-03-14 13:50:49,028] [eda.sales_distribution] [INFO] Generating sales distribution plot
+[2026-03-14 13:50:49,741] [eda.sales_distribution] [INFO] Sales stats: mean=6956.0, median=6369.0, std=3103.8
+[2026-03-14 13:51:52,383] [eda.sales_distribution] [INFO] Generating sales distribution plot
+[2026-03-14 13:51:52,764] [eda.sales_distribution] [INFO] Sales stats: mean=6956.0, median=6369.0, std=3103.8
+[2026-03-14 13:51:56,750] [eda.seasonality] [INFO] Analyzing seasonality patterns
+[2026-03-14 13:52:00,026] [eda.promotion] [INFO] Analyzing promotion impact
+[2026-03-14 13:52:00,297] [eda.promotion] [INFO] Promo lift: 38.8% (promo_avg=8228.7, no_promo_avg=5929.8)
+[2026-03-14 13:55:11,235] [preprocessing.missing_values] [INFO] Handling missing values — shape: (5000, 18)
+[2026-03-14 13:55:11,250] [preprocessing.missing_values] [INFO] Missing values handled — remaining nulls: 0
+[2026-03-14 13:55:11,254] [preprocessing.closed_store_filter] [INFO] Filtered closed/zero-sales stores — removed 9 rows, 4991 remaining
+[2026-03-14 13:55:11,258] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
+[2026-03-14 13:55:11,274] [features.date] [INFO] Date features extracted — added Year, Month, Day, WeekOfYear, IsWeekend, IsMonthStart, IsMonthEnd
+[2026-03-14 13:55:11,288] [features.date] [INFO] Date features extracted — added Year, Month, Day, WeekOfYear, IsWeekend, IsMonthStart, IsMonthEnd
+[2026-03-14 13:55:11,303] [features.date] [INFO] Date features extracted — added Year, Month, Day, WeekOfYear, IsWeekend, IsMonthStart, IsMonthEnd
+[2026-03-14 13:55:11,324] [features.date] [INFO] Date features extracted — added Year, Month, Day, WeekOfYear, IsWeekend, IsMonthStart, IsMonthEnd
+[2026-03-14 13:55:11,391] [features.promotion] [INFO] Promotion features extracted — Promo2Active, PromoCombo
+[2026-03-14 13:55:11,405] [features.date] [INFO] Date features extracted — added Year, Month, Day, WeekOfYear, IsWeekend, IsMonthStart, IsMonthEnd
+[2026-03-14 13:55:11,475] [features.promotion] [INFO] Promotion features extracted — Promo2Active, PromoCombo
+[2026-03-14 13:55:11,505] [features.competition] [INFO] Competition features extracted — CompetitionOpen (months), CompetitionDistanceLog
+[2026-03-14 13:55:11,540] [features.competition] [INFO] Competition features extracted — CompetitionOpen (months), CompetitionDistanceLog
+[2026-03-14 13:55:11,563] [features.competition] [INFO] Competition features extracted — CompetitionOpen (months), CompetitionDistanceLog
