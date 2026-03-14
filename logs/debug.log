@@ -1,0 +1,24 @@
+Tracebacks
+API errors
+failed preprocessing steps[2026-03-14 13:23:37,255] [ingestion.load_sales_data] [ERROR] Sales data file not found: C:\Users\NEO\AppData\Local\Temp\pytest-of-NEO\pytest-0\test_file_not_found_raises0\nonexistent.csv
+[2026-03-14 13:23:37,271] [ingestion.load_store_data] [ERROR] Store data file not found: C:\Users\NEO\AppData\Local\Temp\pytest-of-NEO\pytest-0\test_file_not_found_raises1\nonexistent.csv
+[2026-03-14 13:33:01,018] [ingestion.load_sales_data] [ERROR] Sales data file not found: C:\Users\NEO\AppData\Local\Temp\pytest-of-NEO\pytest-1\test_file_not_found_raises0\nonexistent.csv
+[2026-03-14 13:33:01,036] [ingestion.load_store_data] [ERROR] Store data file not found: C:\Users\NEO\AppData\Local\Temp\pytest-of-NEO\pytest-1\test_file_not_found_raises1\nonexistent.csv
+[2026-03-14 13:34:01,696] [ingestion.load_sales_data] [ERROR] Sales data file not found: nonexistent.csv
+[2026-03-14 13:34:01,697] [ingestion.load_store_data] [ERROR] Store data file not found: nonexistent.csv
+[2026-03-14 13:35:04,642] [ingestion.load_sales_data] [ERROR] Sales data file not found: nonexistent_file.csv
+[2026-03-14 13:35:04,646] [ingestion.load_store_data] [ERROR] Store data file not found: nonexistent_file.csv
+[2026-03-14 13:42:04,462] [ingestion.load_sales_data] [ERROR] Sales data file not found: nonexistent_file.csv
+[2026-03-14 13:42:04,467] [ingestion.load_store_data] [ERROR] Store data file not found: nonexistent_file.csv
+[2026-03-14 13:50:06,404] [ingestion.load_sales_data] [ERROR] Sales data file not found: nonexistent_file.csv
+[2026-03-14 13:50:06,407] [ingestion.load_store_data] [ERROR] Store data file not found: nonexistent_file.csv
+[2026-03-14 13:59:13,639] [ingestion.load_sales_data] [ERROR] Sales data file not found: nonexistent_file.csv
+[2026-03-14 13:59:13,643] [ingestion.load_store_data] [ERROR] Store data file not found: nonexistent_file.csv
+[2026-03-14 14:06:16,864] [ingestion.load_sales_data] [ERROR] Sales data file not found: nonexistent_file.csv
+[2026-03-14 14:06:16,868] [ingestion.load_store_data] [ERROR] Store data file not found: nonexistent_file.csv
+[2026-03-14 14:32:37,713] [ingestion.load_sales_data] [ERROR] Sales data file not found: nonexistent_file.csv
+[2026-03-14 14:32:37,716] [ingestion.load_store_data] [ERROR] Store data file not found: nonexistent_file.csv
+[2026-03-14 14:44:42,609] [ingestion.load_sales_data] [ERROR] Sales data file not found: nonexistent_file.csv
+[2026-03-14 14:44:42,613] [ingestion.load_store_data] [ERROR] Store data file not found: nonexistent_file.csv
+[2026-03-14 15:47:14,085] [ingestion.load_sales_data] [ERROR] Sales data file not found: nonexistent_file.csv
+[2026-03-14 15:47:14,093] [ingestion.load_store_data] [ERROR] Store data file not found: nonexistent_file.csv

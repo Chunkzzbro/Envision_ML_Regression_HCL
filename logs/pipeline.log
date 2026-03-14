@@ -455,3 +455,26 @@
 [2026-03-14 15:55:01,581] [evaluation.rmse] [INFO] RMSE = 10.0000
 [2026-03-14 15:55:01,583] [evaluation.mae] [INFO] MAE = 10.0000
 [2026-03-14 15:55:01,585] [evaluation.r2] [INFO] R2 = 0.9850
+[2026-03-14 15:58:47,737] [api] [INFO] Model loaded with 25 features
+[2026-03-14 16:01:00,808] [api] [INFO] Prediction: Store=1, Sales=4605.7
+[2026-03-14 16:02:56,126] [preprocessing.missing_values] [INFO] Handling missing values — shape: (1017209, 18)
+[2026-03-14 16:02:56,568] [preprocessing.missing_values] [INFO] Missing values handled — remaining nulls: 0
+[2026-03-14 16:02:56,811] [preprocessing.closed_store_filter] [INFO] Filtered closed/zero-sales stores — removed 172871 rows, 844338 remaining
+[2026-03-14 16:02:56,986] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
+[2026-03-14 16:02:57,430] [features.date] [INFO] Date features extracted — added Year, Month, Day, WeekOfYear, IsWeekend, IsMonthStart, IsMonthEnd
+[2026-03-14 16:03:04,820] [features.promotion] [INFO] Promotion features extracted — Promo2Active, PromoCombo
+[2026-03-14 16:03:05,653] [features.competition] [INFO] Competition features extracted — CompetitionOpen (months), CompetitionDistanceLog
+[2026-03-14 16:04:27,706] [api] [INFO] Prediction: Store=257, Sales=6974.9
+[2026-03-14 16:05:18,473] [api] [INFO] Prediction: Store=378, Sales=9032.2
+[2026-03-14 16:06:24,646] [evaluation.rmse] [INFO] RMSE = 10.0000
+[2026-03-14 16:06:24,665] [evaluation.mae] [INFO] MAE = 10.0000
+[2026-03-14 16:06:24,676] [evaluation.r2] [INFO] R2 = 0.9850
+[2026-03-14 16:07:48,223] [evaluation.rmse] [INFO] RMSE = 673.3479
+[2026-03-14 16:07:48,231] [evaluation.mae] [INFO] MAE = 460.4995
+[2026-03-14 16:07:48,236] [evaluation.r2] [INFO] R2 = 0.9530
+[2026-03-14 16:08:42,732] [evaluation.rmse] [INFO] RMSE = 693.3206
+[2026-03-14 16:08:42,737] [evaluation.mae] [INFO] MAE = 475.2922
+[2026-03-14 16:08:42,743] [evaluation.r2] [INFO] R2 = 0.9502
+[2026-03-14 16:10:46,940] [evaluation.rmse] [INFO] RMSE = 693.3206
+[2026-03-14 16:10:46,946] [evaluation.mae] [INFO] MAE = 475.2922
+[2026-03-14 16:10:46,951] [evaluation.r2] [INFO] R2 = 0.9502
