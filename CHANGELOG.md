@@ -42,3 +42,10 @@ Initial project structure
 - Added src/models/lightgbm_model.py — leaf-wise boosting (R2=0.81)
 - Added tests/test_models.py — 8 unit tests (all passing)
 - Generated data/processed/model_comparison.csv
+
+## v0.7 — Sprint 7: Hyperparameter Tuning
+- Added src/tuning/hyperparameter_tuning.py — RandomizedSearchCV for XGBoost + LightGBM
+- Added tests/test_tuning.py — 4 unit tests (all passing)
+- XGBoost tuned: R2=0.953, RMSPE=0.120 (was R2=0.905, RMSPE=0.170)
+- LightGBM tuned: R2=0.941, RMSPE=0.132 (was R2=0.808, RMSPE=0.245)
+- Saved best_params.json and updated model_comparison.csv

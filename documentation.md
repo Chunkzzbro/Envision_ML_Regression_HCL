@@ -117,3 +117,21 @@ Sales = 5400
 | LightGBM          | 1361.1  |  980.7  | 0.8080 | 0.2450 |
 
 Best performer: XGBoost (R2=0.91, RMSPE=0.17)
+
+## Sprint 7 — Hyperparameter Tuning
+
+### Files Modified
+- src/tuning/hyperparameter_tuning.py — RandomizedSearchCV (25 iter, 3-fold CV)
+- tests/test_tuning.py — 4 unit tests
+- data/processed/model_comparison.csv — updated with tuned results
+- data/processed/best_params.json — best hyperparameters
+
+### Results
+| Model | RMSE | MAE | R2 | RMSPE |
+|-------|------|-----|----|----|
+| XGBoost (tuned) | 673.3 | 460.5 | 0.9530 | 0.1200 |
+| LightGBM (tuned) | 752.1 | 520.2 | 0.9414 | 0.1321 |
+
+### Best Hyperparameters
+XGBoost: n_estimators=500, max_depth=10, lr=0.1, subsample=0.8, colsample=0.9, min_child_weight=5
+LightGBM: n_estimators=500, max_depth=8, lr=0.15, num_leaves=127, subsample=0.7, colsample=0.9, min_child_samples=30

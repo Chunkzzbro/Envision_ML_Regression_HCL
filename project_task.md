@@ -1,7 +1,7 @@
 # Project Task Tracker
 
 Current Sprint
-Sprint 7 — Hyperparameter Tuning
+Sprint 8 — Evaluation
 
 Completed
 - Sprint 1 — Data Ingestion (12/12 tests)
@@ -10,13 +10,13 @@ Completed
 - Sprint 4 — Feature Engineering (8/8 tests)
 - Sprint 5 — Feature Selection (6/6 tests)
 - Sprint 6 — Model Training (8/8 tests)
-  - XGBoost best: R2=0.91, RMSPE=0.17
-  - LightGBM: R2=0.81 (tuning candidate)
+- Sprint 7 — Hyperparameter Tuning (4/4 tests)
+  - XGBoost tuned: R2=0.953, RMSPE=0.120
+  - LightGBM tuned: R2=0.941, RMSPE=0.132
 
 In Progress
-- Hyperparameter tuning (XGBoost + LightGBM)
+- Evaluation module
 
 Next Tasks
-- GridSearchCV / RandomSearch / Optuna tuning
-- Retrain with best params
-- Update model_comparison.csv
+- RMSE, MAE, R2, residual plots modules
+- Final model selection
