@@ -17,3 +17,9 @@ Initial project structure
 - Added src/preprocessing/closed_store_filter.py — removes closed/zero-sales rows
 - Added src/preprocessing/categorical_encoding.py — integer encoding for categoricals
 - Added tests/test_preprocessing.py — 9 unit tests (all passing)
+
+## v0.4 — Sprint 3: Exploratory Data Analysis
+- Added src/eda/sales_distribution.py — histogram + boxplot + stats
+- Added src/eda/seasonality_analysis.py — monthly/yearly trends + day-of-week
+- Added src/eda/promotion_analysis.py — promo vs no-promo lift analysis
+- Added tests/test_eda.py — 6 unit tests (all passing)

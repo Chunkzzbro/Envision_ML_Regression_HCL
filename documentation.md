@@ -59,3 +59,17 @@ Sales = 5400
 - Filtered rows where Open != 1 or Sales == 0
 - Encoded StateHoliday (0/a/b/c -> 0/1/2/3), StoreType (a-d -> 1-4), Assortment (a-c -> 1-3)
 - All 9 unit tests passing
+
+## Sprint 3 — Exploratory Data Analysis
+
+### Files Modified
+- src/eda/sales_distribution.py — Sales histogram, boxplot by day, descriptive stats
+- src/eda/seasonality_analysis.py — Monthly/yearly trends, day-of-week averages
+- src/eda/promotion_analysis.py — Promo vs no-promo comparison, lift calculation
+- tests/test_eda.py — 6 unit tests for EDA module
+
+### Changes Implemented
+- Sales distribution plots with skew analysis
+- Seasonality: identifies peak/low months and day-of-week patterns
+- Promotion analysis: calculates percentage lift from promotions
+- All 6 unit tests passing

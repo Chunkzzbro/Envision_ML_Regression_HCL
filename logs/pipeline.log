@@ -141,3 +141,25 @@
 [2026-03-14 13:40:14,142] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
 [2026-03-14 13:40:14,146] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
 [2026-03-14 13:40:14,149] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
+[2026-03-14 13:41:52,509] [ingestion.load_sales_data] [INFO] Loading sales data from c:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\train.csv
+[2026-03-14 13:41:53,445] [ingestion.load_sales_data] [INFO] Sales data loaded successfully — 1017209 rows, 9 columns
+[2026-03-14 13:41:55,507] [ingestion.load_store_data] [INFO] Loading store metadata from c:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\store.csv
+[2026-03-14 13:41:55,514] [ingestion.load_store_data] [INFO] Store data loaded successfully — 1115 rows, 10 columns
+[2026-03-14 13:41:57,628] [ingestion.merge_datasets] [INFO] Merging datasets — sales: 1017209 rows, store: 1115 rows
+[2026-03-14 13:41:57,781] [ingestion.merge_datasets] [INFO] Merge complete — 1017209 rows, 18 columns
+[2026-03-14 13:42:02,056] [ingestion.merge_datasets] [INFO] Merged dataset saved to c:\Users\NEO\Desktop\HCL Hackathon - Envision\data\interim\merged_data.csv
+[2026-03-14 13:42:04,459] [ingestion.load_sales_data] [INFO] Loading sales data from nonexistent_file.csv
+[2026-03-14 13:42:04,462] [ingestion.load_sales_data] [ERROR] Sales data file not found: nonexistent_file.csv
+[2026-03-14 13:42:04,464] [ingestion.load_store_data] [INFO] Loading store metadata from nonexistent_file.csv
+[2026-03-14 13:42:04,467] [ingestion.load_store_data] [ERROR] Store data file not found: nonexistent_file.csv
+[2026-03-14 13:42:07,876] [preprocessing.missing_values] [INFO] Handling missing values — shape: (1017209, 18)
+[2026-03-14 13:42:08,326] [preprocessing.missing_values] [INFO] Missing values handled — remaining nulls: 0
+[2026-03-14 13:42:17,536] [preprocessing.missing_values] [INFO] Handling missing values — shape: (1017209, 18)
+[2026-03-14 13:42:18,055] [preprocessing.missing_values] [INFO] Missing values handled — remaining nulls: 0
+[2026-03-14 13:42:18,506] [preprocessing.closed_store_filter] [INFO] Filtered closed/zero-sales stores — removed 172871 rows, 844338 remaining
+[2026-03-14 13:42:23,667] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
+[2026-03-14 13:47:18,542] [eda.sales_distribution] [INFO] Generating sales distribution plot
+[2026-03-14 13:47:18,802] [eda.sales_distribution] [INFO] Sales stats: mean=7483.2, median=7040.0, std=3074.1
+[2026-03-14 13:47:18,804] [eda.seasonality] [INFO] Analyzing seasonality patterns
+[2026-03-14 13:47:19,001] [eda.promotion] [INFO] Analyzing promotion impact
+[2026-03-14 13:47:19,146] [eda.promotion] [INFO] Promo lift: 46.1% (promo_avg=8487.1, no_promo_avg=5808.6)
