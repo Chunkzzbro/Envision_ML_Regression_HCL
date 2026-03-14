@@ -49,3 +49,9 @@ Initial project structure
 - XGBoost tuned: R2=0.953, RMSPE=0.120 (was R2=0.905, RMSPE=0.170)
 - LightGBM tuned: R2=0.941, RMSPE=0.132 (was R2=0.808, RMSPE=0.245)
 - Saved best_params.json and updated model_comparison.csv
+
+## v0.8 — Sprint 8: Evaluation
+- Added src/evaluation/rmse.py, mae.py, r2_score.py, residual_plots.py
+- Added tests/test_evaluation.py — 8 unit tests (all passing)
+- Residual plots: residuals vs predicted, histogram, actual vs predicted
+- Ensemble evaluation (XGBoost + LightGBM average)

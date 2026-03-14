@@ -135,3 +135,19 @@ Best performer: XGBoost (R2=0.91, RMSPE=0.17)
 ### Best Hyperparameters
 XGBoost: n_estimators=500, max_depth=10, lr=0.1, subsample=0.8, colsample=0.9, min_child_weight=5
 LightGBM: n_estimators=500, max_depth=8, lr=0.15, num_leaves=127, subsample=0.7, colsample=0.9, min_child_samples=30
+
+## Sprint 8 — Evaluation
+
+### Files Modified
+- src/evaluation/rmse.py — custom RMSE computation
+- src/evaluation/mae.py — custom MAE computation
+- src/evaluation/r2_score.py — custom R2 computation
+- src/evaluation/residual_plots.py — 3-panel residual visualization
+- tests/test_evaluation.py — 8 unit tests
+
+### Changes Implemented
+- Custom metric modules verified against known values
+- Residual plots: scatter (residuals vs predicted), histogram, actual vs predicted
+- Ensemble evaluation: XGBoost + LightGBM averaged predictions
+- All 8 unit tests passing
+- Production model selected: XGBoost (tuned) — R2=0.953, RMSPE=0.120

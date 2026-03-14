@@ -1,7 +1,7 @@
 # Project Task Tracker
 
 Current Sprint
-Sprint 8 — Evaluation
+Sprint 9 — Deployment
 
 Completed
 - Sprint 1 — Data Ingestion (12/12 tests)
@@ -11,12 +11,13 @@ Completed
 - Sprint 5 — Feature Selection (6/6 tests)
 - Sprint 6 — Model Training (8/8 tests)
 - Sprint 7 — Hyperparameter Tuning (4/4 tests)
-  - XGBoost tuned: R2=0.953, RMSPE=0.120
-  - LightGBM tuned: R2=0.941, RMSPE=0.132
+- Sprint 8 — Evaluation (8/8 tests)
+  - Production model: XGBoost (tuned) R2=0.953, RMSPE=0.120
 
 In Progress
-- Evaluation module
+- Deployment
 
 Next Tasks
-- RMSE, MAE, R2, residual plots modules
-- Final model selection
+- Save model as .pkl
+- FastAPI prediction endpoint
+- Streamlit dashboard

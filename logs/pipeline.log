@@ -403,3 +403,10 @@
 [2026-03-14 15:28:11,213] [tuning.hyperparameter] [INFO] LightGBM best CV RMSE: 774.3
 [2026-03-14 15:28:15,151] [tuning.hyperparameter] [INFO] Tuned XGBoost  — RMSE=673.3, R2=0.9530, RMSPE=0.1200
 [2026-03-14 15:28:15,153] [tuning.hyperparameter] [INFO] Tuned LightGBM — RMSE=752.1, R2=0.9414, RMSPE=0.1321
+[2026-03-14 15:44:13,179] [evaluation.rmse] [INFO] RMSE = 0.0000
+[2026-03-14 15:44:13,182] [evaluation.rmse] [INFO] RMSE = 10.0000
+[2026-03-14 15:44:13,184] [evaluation.mae] [INFO] MAE = 0.0000
+[2026-03-14 15:44:13,190] [evaluation.mae] [INFO] MAE = 10.0000
+[2026-03-14 15:44:13,193] [evaluation.r2] [INFO] R2 = 1.0000
+[2026-03-14 15:44:13,195] [evaluation.r2] [INFO] R2 = 0.9950
+[2026-03-14 15:44:13,948] [evaluation.residual_plots] [INFO] Residual plots saved to C:\Users\NEO\AppData\Local\Temp\pytest-of-NEO\pytest-2\test_saves_file0\test_residuals.png
