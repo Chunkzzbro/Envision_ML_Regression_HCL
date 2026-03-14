@@ -410,3 +410,48 @@
 [2026-03-14 15:44:13,193] [evaluation.r2] [INFO] R2 = 1.0000
 [2026-03-14 15:44:13,195] [evaluation.r2] [INFO] R2 = 0.9950
 [2026-03-14 15:44:13,948] [evaluation.residual_plots] [INFO] Residual plots saved to C:\Users\NEO\AppData\Local\Temp\pytest-of-NEO\pytest-2\test_saves_file0\test_residuals.png
+[2026-03-14 15:47:06,577] [ingestion.load_sales_data] [INFO] Loading sales data from c:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\train.csv
+[2026-03-14 15:47:07,778] [ingestion.load_sales_data] [INFO] Sales data loaded successfully — 1017209 rows, 9 columns
+[2026-03-14 15:47:08,007] [ingestion.load_store_data] [INFO] Loading store metadata from c:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\store.csv
+[2026-03-14 15:47:08,036] [ingestion.load_store_data] [INFO] Store data loaded successfully — 1115 rows, 10 columns
+[2026-03-14 15:47:09,051] [ingestion.merge_datasets] [INFO] Merging datasets — sales: 1017209 rows, store: 1115 rows
+[2026-03-14 15:47:09,244] [ingestion.merge_datasets] [INFO] Merge complete — 1017209 rows, 18 columns
+[2026-03-14 15:47:13,806] [ingestion.merge_datasets] [INFO] Merged dataset saved to c:\Users\NEO\Desktop\HCL Hackathon - Envision\data\interim\merged_data.csv
+[2026-03-14 15:47:14,083] [ingestion.load_sales_data] [INFO] Loading sales data from nonexistent_file.csv
+[2026-03-14 15:47:14,085] [ingestion.load_sales_data] [ERROR] Sales data file not found: nonexistent_file.csv
+[2026-03-14 15:47:14,089] [ingestion.load_store_data] [INFO] Loading store metadata from nonexistent_file.csv
+[2026-03-14 15:47:14,093] [ingestion.load_store_data] [ERROR] Store data file not found: nonexistent_file.csv
+[2026-03-14 15:47:14,552] [preprocessing.missing_values] [INFO] Handling missing values — shape: (1017209, 18)
+[2026-03-14 15:47:15,058] [preprocessing.missing_values] [INFO] Missing values handled — remaining nulls: 0
+[2026-03-14 15:47:15,719] [preprocessing.closed_store_filter] [INFO] Filtered closed/zero-sales stores — removed 172871 rows, 844338 remaining
+[2026-03-14 15:47:16,010] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
+[2026-03-14 15:47:16,651] [eda.sales_distribution] [INFO] Generating sales distribution plot
+[2026-03-14 15:47:17,192] [eda.sales_distribution] [INFO] Sales stats: mean=6956.0, median=6369.0, std=3103.8
+[2026-03-14 15:47:17,491] [eda.seasonality] [INFO] Analyzing seasonality patterns
+[2026-03-14 15:47:18,542] [eda.promotion] [INFO] Analyzing promotion impact
+[2026-03-14 15:47:18,818] [eda.promotion] [INFO] Promo lift: 38.8% (promo_avg=8228.7, no_promo_avg=5929.8)
+[2026-03-14 15:47:22,045] [features.date] [INFO] Date features extracted — added Year, Month, Day, WeekOfYear, IsWeekend, IsMonthStart, IsMonthEnd
+[2026-03-14 15:47:31,407] [features.promotion] [INFO] Promotion features extracted — Promo2Active, PromoCombo
+[2026-03-14 15:47:32,612] [features.competition] [INFO] Competition features extracted — CompetitionOpen (months), CompetitionDistanceLog
+[2026-03-14 15:47:34,788] [feature_selection.correlation] [INFO] Correlation matrix computed — 27 features
+[2026-03-14 15:47:36,450] [feature_selection.correlation] [INFO] Correlation matrix computed — 27 features
+[2026-03-14 15:47:36,468] [feature_selection.correlation] [INFO] Top 10 correlations with Sales: ['Customers', 'Promo', 'PromoCombo', 'DayOfWeek', 'IsWeekend', 'Promo2SinceYear', 'Promo2', 'Assortment', 'CompetitionDistanceLog', 'WeekOfYear']
+[2026-03-14 15:47:38,181] [feature_selection.correlation] [INFO] Correlation matrix computed — 27 features
+[2026-03-14 15:47:43,328] [feature_selection.correlation] [INFO] Dropping 2 highly correlated features (threshold=0.95): ['Promo2SinceYear', 'WeekOfYear']
+[2026-03-14 15:48:22,166] [feature_selection.vif] [INFO] VIF calculated for 26 features — max VIF: inf (Promo)
+[2026-03-14 15:48:47,084] [feature_selection.vif] [INFO] VIF calculated for 26 features — max VIF: inf (Promo)
+[2026-03-14 15:48:47,130] [feature_selection.vif] [INFO] Dropping 7 features with VIF > 10.0: ['Promo', 'Promo2Active', 'PromoCombo', 'Promo2', 'Promo2SinceYear', 'Month', 'WeekOfYear']
+[2026-03-14 15:50:38,260] [pipeline.training] [INFO] Starting training pipeline
+[2026-03-14 15:50:45,292] [preprocessing.missing_values] [INFO] Handling missing values — shape: (1017209, 18)
+[2026-03-14 15:50:46,365] [preprocessing.missing_values] [INFO] Missing values handled — remaining nulls: 0
+[2026-03-14 15:50:46,874] [preprocessing.closed_store_filter] [INFO] Filtered closed/zero-sales stores — removed 172871 rows, 844338 remaining
+[2026-03-14 15:50:47,205] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
+[2026-03-14 15:50:48,257] [features.date] [INFO] Date features extracted — added Year, Month, Day, WeekOfYear, IsWeekend, IsMonthStart, IsMonthEnd
+[2026-03-14 15:51:10,265] [features.promotion] [INFO] Promotion features extracted — Promo2Active, PromoCombo
+[2026-03-14 15:51:13,128] [features.competition] [INFO] Competition features extracted — CompetitionOpen (months), CompetitionDistanceLog
+[2026-03-14 15:51:13,433] [pipeline.training] [INFO] Data prepared: (844338, 26)
+[2026-03-14 15:53:23,797] [pipeline.training] [INFO] Model trained on 844338 rows
+[2026-03-14 15:53:24,065] [pipeline.training] [INFO] Model saved to C:\Users\NEO\Desktop\HCL Hackathon - Envision\models\sales_forecast_model.pkl
+[2026-03-14 15:55:01,581] [evaluation.rmse] [INFO] RMSE = 10.0000
+[2026-03-14 15:55:01,583] [evaluation.mae] [INFO] MAE = 10.0000
+[2026-03-14 15:55:01,585] [evaluation.r2] [INFO] R2 = 0.9850

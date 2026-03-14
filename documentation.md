@@ -151,3 +151,18 @@ LightGBM: n_estimators=500, max_depth=8, lr=0.15, num_leaves=127, subsample=0.7,
 - Ensemble evaluation: XGBoost + LightGBM averaged predictions
 - All 8 unit tests passing
 - Production model selected: XGBoost (tuned) — R2=0.953, RMSPE=0.120
+
+## Sprint 9 — Deployment
+
+### Files Modified
+- src/pipeline/training_pipeline.py — end-to-end pipeline
+- api/app.py — FastAPI prediction API
+- ui/dashboard.py — Streamlit UI
+- models/sales_forecast_model.pkl — serialized tuned XGBoost
+- tests/test_api.py — 5 unit tests
+
+### Usage
+1. Train model: `python src/pipeline/training_pipeline.py`
+2. Start API: `uvicorn api.app:app --reload`
+3. Start UI: `streamlit run ui/dashboard.py`
+4. Test: `POST /predict` with store features, returns `{"prediction": numeric_value}`

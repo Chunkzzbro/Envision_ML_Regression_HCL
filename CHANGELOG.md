@@ -55,3 +55,10 @@ Initial project structure
 - Added tests/test_evaluation.py — 8 unit tests (all passing)
 - Residual plots: residuals vs predicted, histogram, actual vs predicted
 - Ensemble evaluation (XGBoost + LightGBM average)
+
+## v0.9 — Sprint 9: Deployment
+- Added src/pipeline/training_pipeline.py — full pipeline, trains and saves model
+- Added api/app.py — FastAPI with /predict and /health endpoints
+- Added ui/dashboard.py — Streamlit prediction dashboard
+- Added tests/test_api.py — 5 unit tests (all passing)
+- Generated models/sales_forecast_model.pkl (tuned XGBoost)
