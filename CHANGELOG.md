@@ -1,0 +1,13 @@
+# Changelog
+
+## v0.1
+Initial project structure
+
+## v0.2 — Sprint 1: Data Ingestion
+- Added src/utils/logger.py — centralized logging
+- Added src/utils/config.py — project path configuration
+- Added src/ingestion/load_sales_data.py — train.csv loader
+- Added src/ingestion/load_store_data.py — store.csv loader
+- Added src/ingestion/merge_datasets.py — dataset merger (left join on Store)
+- Added tests/test_ingestion.py — 12 unit tests (all passing)
+- Generated data/interim/merged_data.csv (1,017,209 rows x 18 columns)
