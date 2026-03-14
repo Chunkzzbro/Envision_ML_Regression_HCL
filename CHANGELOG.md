@@ -29,3 +29,8 @@ Initial project structure
 - Added src/features/promotion_features.py — Promo2Active, PromoCombo
 - Added src/features/competition_features.py — CompetitionOpen (months), CompetitionDistanceLog
 - Added tests/test_features.py — 8 unit tests (all passing)
+
+## v0.6 — Sprint 5: Feature Selection
+- Added src/feature_selection/correlation_analysis.py — heatmap, top correlations, high-corr drop
+- Added src/feature_selection/vif_analysis.py — VIF calculation, high-VIF drop
+- Added tests/test_feature_selection.py — 6 unit tests (all passing)

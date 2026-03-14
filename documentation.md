@@ -87,3 +87,16 @@ Sales = 5400
 - Promotion: Promo2Active (checks if current month is in PromoInterval), PromoCombo (Promo + Promo2Active)
 - Competition: CompetitionOpen (months since competitor opened), CompetitionDistanceLog (log1p transform)
 - All 8 unit tests passing
+
+## Sprint 5 — Feature Selection
+
+### Files Modified
+- src/feature_selection/correlation_analysis.py — correlation matrix, heatmap, drop threshold
+- src/feature_selection/vif_analysis.py — VIF computation, multicollinearity removal
+- tests/test_feature_selection.py — 6 unit tests
+
+### Changes Implemented
+- Correlation heatmap with top-N feature ranking against Sales
+- Auto-drop features with inter-correlation > 0.95
+- VIF calculation via OLS regression, auto-drop features with VIF > 10
+- All 6 unit tests passing
