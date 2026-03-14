@@ -478,3 +478,6 @@
 [2026-03-14 16:10:46,940] [evaluation.rmse] [INFO] RMSE = 693.3206
 [2026-03-14 16:10:46,946] [evaluation.mae] [INFO] MAE = 475.2922
 [2026-03-14 16:10:46,951] [evaluation.r2] [INFO] R2 = 0.9502
+[2026-03-14 16:51:16,570] [api] [INFO] Prediction: Store=83, Sales=6159.0
+[2026-03-14 16:52:33,166] [api] [INFO] Prediction: Store=83, Sales=6159.0
+[2026-03-14 16:53:36,765] [api] [INFO] Prediction: Store=11, Sales=8288.7
