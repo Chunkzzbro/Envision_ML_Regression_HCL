@@ -45,3 +45,17 @@ Input
 
 Prediction
 Sales = 5400
+
+## Sprint 2 — Data Preprocessing
+
+### Files Modified
+- src/preprocessing/missing_value_handler.py — Fills nulls in competition/promo columns
+- src/preprocessing/closed_store_filter.py — Removes closed stores and zero-sales rows
+- src/preprocessing/categorical_encoding.py — Maps StateHoliday, StoreType, Assortment to integers
+- tests/test_preprocessing.py — 9 unit tests for preprocessing module
+
+### Changes Implemented
+- CompetitionDistance nulls filled with median; CompetitionOpenSince* and Promo2Since* filled with 0; PromoInterval filled with empty string
+- Filtered rows where Open != 1 or Sales == 0
+- Encoded StateHoliday (0/a/b/c -> 0/1/2/3), StoreType (a-d -> 1-4), Assortment (a-c -> 1-3)
+- All 9 unit tests passing

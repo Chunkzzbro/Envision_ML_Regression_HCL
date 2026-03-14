@@ -53,3 +53,91 @@
 [2026-03-14 13:26:54,522] [ingestion.merge_datasets] [INFO] Merging datasets — sales: 1017209 rows, store: 1115 rows
 [2026-03-14 13:26:54,632] [ingestion.merge_datasets] [INFO] Merge complete — 1017209 rows, 18 columns
 [2026-03-14 13:26:59,134] [ingestion.merge_datasets] [INFO] Merged dataset saved to C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\interim\merged_data.csv
+[2026-03-14 13:32:58,391] [ingestion.load_sales_data] [INFO] Loading sales data from C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\train.csv
+[2026-03-14 13:32:59,400] [ingestion.load_sales_data] [INFO] Sales data loaded successfully — 1017209 rows, 9 columns
+[2026-03-14 13:32:59,420] [ingestion.load_sales_data] [INFO] Loading sales data from C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\train.csv
+[2026-03-14 13:33:00,255] [ingestion.load_sales_data] [INFO] Sales data loaded successfully — 1017209 rows, 9 columns
+[2026-03-14 13:33:00,267] [ingestion.load_sales_data] [INFO] Loading sales data from C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\train.csv
+[2026-03-14 13:33:00,992] [ingestion.load_sales_data] [INFO] Sales data loaded successfully — 1017209 rows, 9 columns
+[2026-03-14 13:33:01,018] [ingestion.load_sales_data] [INFO] Loading sales data from C:\Users\NEO\AppData\Local\Temp\pytest-of-NEO\pytest-1\test_file_not_found_raises0\nonexistent.csv
+[2026-03-14 13:33:01,018] [ingestion.load_sales_data] [ERROR] Sales data file not found: C:\Users\NEO\AppData\Local\Temp\pytest-of-NEO\pytest-1\test_file_not_found_raises0\nonexistent.csv
+[2026-03-14 13:33:01,019] [ingestion.load_store_data] [INFO] Loading store metadata from C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\store.csv
+[2026-03-14 13:33:01,024] [ingestion.load_store_data] [INFO] Store data loaded successfully — 1115 rows, 10 columns
+[2026-03-14 13:33:01,025] [ingestion.load_store_data] [INFO] Loading store metadata from C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\store.csv
+[2026-03-14 13:33:01,027] [ingestion.load_store_data] [INFO] Store data loaded successfully — 1115 rows, 10 columns
+[2026-03-14 13:33:01,028] [ingestion.load_store_data] [INFO] Loading store metadata from C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\store.csv
+[2026-03-14 13:33:01,031] [ingestion.load_store_data] [INFO] Store data loaded successfully — 1115 rows, 10 columns
+[2026-03-14 13:33:01,035] [ingestion.load_store_data] [INFO] Loading store metadata from C:\Users\NEO\AppData\Local\Temp\pytest-of-NEO\pytest-1\test_file_not_found_raises1\nonexistent.csv
+[2026-03-14 13:33:01,036] [ingestion.load_store_data] [ERROR] Store data file not found: C:\Users\NEO\AppData\Local\Temp\pytest-of-NEO\pytest-1\test_file_not_found_raises1\nonexistent.csv
+[2026-03-14 13:33:01,037] [ingestion.load_sales_data] [INFO] Loading sales data from C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\train.csv
+[2026-03-14 13:33:01,734] [ingestion.load_sales_data] [INFO] Sales data loaded successfully — 1017209 rows, 9 columns
+[2026-03-14 13:33:01,735] [ingestion.load_store_data] [INFO] Loading store metadata from C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\store.csv
+[2026-03-14 13:33:01,737] [ingestion.load_store_data] [INFO] Store data loaded successfully — 1115 rows, 10 columns
+[2026-03-14 13:33:01,737] [ingestion.merge_datasets] [INFO] Merging datasets — sales: 1017209 rows, store: 1115 rows
+[2026-03-14 13:33:01,874] [ingestion.merge_datasets] [INFO] Merge complete — 1017209 rows, 18 columns
+[2026-03-14 13:33:06,337] [ingestion.merge_datasets] [INFO] Merged dataset saved to C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\interim\test_merged.csv
+[2026-03-14 13:33:06,377] [ingestion.load_sales_data] [INFO] Loading sales data from C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\train.csv
+[2026-03-14 13:33:07,135] [ingestion.load_sales_data] [INFO] Sales data loaded successfully — 1017209 rows, 9 columns
+[2026-03-14 13:33:07,135] [ingestion.load_store_data] [INFO] Loading store metadata from C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\store.csv
+[2026-03-14 13:33:07,137] [ingestion.load_store_data] [INFO] Store data loaded successfully — 1115 rows, 10 columns
+[2026-03-14 13:33:07,137] [ingestion.merge_datasets] [INFO] Merging datasets — sales: 1017209 rows, store: 1115 rows
+[2026-03-14 13:33:07,253] [ingestion.merge_datasets] [INFO] Merge complete — 1017209 rows, 18 columns
+[2026-03-14 13:33:12,055] [ingestion.merge_datasets] [INFO] Merged dataset saved to C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\interim\test_merged2.csv
+[2026-03-14 13:33:12,108] [ingestion.load_sales_data] [INFO] Loading sales data from C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\train.csv
+[2026-03-14 13:33:13,187] [ingestion.load_sales_data] [INFO] Sales data loaded successfully — 1017209 rows, 9 columns
+[2026-03-14 13:33:13,187] [ingestion.load_store_data] [INFO] Loading store metadata from C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\store.csv
+[2026-03-14 13:33:13,191] [ingestion.load_store_data] [INFO] Store data loaded successfully — 1115 rows, 10 columns
+[2026-03-14 13:33:13,191] [ingestion.merge_datasets] [INFO] Merging datasets — sales: 1017209 rows, store: 1115 rows
+[2026-03-14 13:33:13,390] [ingestion.merge_datasets] [INFO] Merge complete — 1017209 rows, 18 columns
+[2026-03-14 13:33:19,831] [ingestion.merge_datasets] [INFO] Merged dataset saved to C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\interim\test_merged3.csv
+[2026-03-14 13:33:19,903] [ingestion.load_sales_data] [INFO] Loading sales data from C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\train.csv
+[2026-03-14 13:33:20,915] [ingestion.load_sales_data] [INFO] Sales data loaded successfully — 1017209 rows, 9 columns
+[2026-03-14 13:33:20,916] [ingestion.load_store_data] [INFO] Loading store metadata from C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\store.csv
+[2026-03-14 13:33:20,920] [ingestion.load_store_data] [INFO] Store data loaded successfully — 1115 rows, 10 columns
+[2026-03-14 13:33:20,921] [ingestion.merge_datasets] [INFO] Merging datasets — sales: 1017209 rows, store: 1115 rows
+[2026-03-14 13:33:21,154] [ingestion.merge_datasets] [INFO] Merge complete — 1017209 rows, 18 columns
+[2026-03-14 13:33:30,306] [ingestion.merge_datasets] [INFO] Merged dataset saved to C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\interim\test_merged4.csv
+[2026-03-14 13:33:56,685] [ingestion.load_sales_data] [INFO] Loading sales data from C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\train.csv
+[2026-03-14 13:33:57,350] [ingestion.load_sales_data] [INFO] Sales data loaded successfully — 1017209 rows, 9 columns
+[2026-03-14 13:33:57,362] [ingestion.load_store_data] [INFO] Loading store metadata from C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\store.csv
+[2026-03-14 13:33:57,364] [ingestion.load_store_data] [INFO] Store data loaded successfully — 1115 rows, 10 columns
+[2026-03-14 13:33:57,368] [ingestion.merge_datasets] [INFO] Merging datasets — sales: 1017209 rows, store: 1115 rows
+[2026-03-14 13:33:57,457] [ingestion.merge_datasets] [INFO] Merge complete — 1017209 rows, 18 columns
+[2026-03-14 13:34:01,691] [ingestion.merge_datasets] [INFO] Merged dataset saved to C:\Users\NEO\Desktop\HCL Hackathon - Envision\data\interim\merged_data.csv
+[2026-03-14 13:34:01,696] [ingestion.load_sales_data] [INFO] Loading sales data from nonexistent.csv
+[2026-03-14 13:34:01,696] [ingestion.load_sales_data] [ERROR] Sales data file not found: nonexistent.csv
+[2026-03-14 13:34:01,697] [ingestion.load_store_data] [INFO] Loading store metadata from nonexistent.csv
+[2026-03-14 13:34:01,697] [ingestion.load_store_data] [ERROR] Store data file not found: nonexistent.csv
+[2026-03-14 13:34:46,826] [ingestion.load_sales_data] [INFO] Loading sales data from c:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\train.csv
+[2026-03-14 13:34:47,661] [ingestion.load_sales_data] [INFO] Sales data loaded successfully — 1017209 rows, 9 columns
+[2026-03-14 13:34:52,576] [ingestion.load_store_data] [INFO] Loading store metadata from c:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\store.csv
+[2026-03-14 13:34:52,582] [ingestion.load_store_data] [INFO] Store data loaded successfully — 1115 rows, 10 columns
+[2026-03-14 13:34:55,411] [ingestion.merge_datasets] [INFO] Merging datasets — sales: 1017209 rows, store: 1115 rows
+[2026-03-14 13:34:55,576] [ingestion.merge_datasets] [INFO] Merge complete — 1017209 rows, 18 columns
+[2026-03-14 13:34:59,965] [ingestion.merge_datasets] [INFO] Merged dataset saved to c:\Users\NEO\Desktop\HCL Hackathon - Envision\data\interim\merged_data.csv
+[2026-03-14 13:35:04,639] [ingestion.load_sales_data] [INFO] Loading sales data from nonexistent_file.csv
+[2026-03-14 13:35:04,642] [ingestion.load_sales_data] [ERROR] Sales data file not found: nonexistent_file.csv
+[2026-03-14 13:35:04,644] [ingestion.load_store_data] [INFO] Loading store metadata from nonexistent_file.csv
+[2026-03-14 13:35:04,646] [ingestion.load_store_data] [ERROR] Store data file not found: nonexistent_file.csv
+[2026-03-14 13:39:36,775] [preprocessing.missing_values] [INFO] Handling missing values — shape: (5000, 18)
+[2026-03-14 13:39:36,785] [preprocessing.missing_values] [INFO] Missing values handled — remaining nulls: 10518
+[2026-03-14 13:39:36,986] [preprocessing.missing_values] [INFO] Handling missing values — shape: (5000, 18)
+[2026-03-14 13:39:36,989] [preprocessing.missing_values] [INFO] Missing values handled — remaining nulls: 10518
+[2026-03-14 13:39:36,992] [preprocessing.closed_store_filter] [INFO] Filtered closed/zero-sales stores — removed 9 rows, 4991 remaining
+[2026-03-14 13:39:36,999] [preprocessing.closed_store_filter] [INFO] Filtered closed/zero-sales stores — removed 9 rows, 4991 remaining
+[2026-03-14 13:39:37,003] [preprocessing.closed_store_filter] [INFO] Filtered closed/zero-sales stores — removed 9 rows, 4991 remaining
+[2026-03-14 13:39:37,008] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
+[2026-03-14 13:39:37,016] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
+[2026-03-14 13:39:37,021] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
+[2026-03-14 13:39:37,025] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
+[2026-03-14 13:40:14,107] [preprocessing.missing_values] [INFO] Handling missing values — shape: (5000, 18)
+[2026-03-14 13:40:14,113] [preprocessing.missing_values] [INFO] Missing values handled — remaining nulls: 0
+[2026-03-14 13:40:14,116] [preprocessing.missing_values] [INFO] Handling missing values — shape: (5000, 18)
+[2026-03-14 13:40:14,118] [preprocessing.missing_values] [INFO] Missing values handled — remaining nulls: 0
+[2026-03-14 13:40:14,125] [preprocessing.closed_store_filter] [INFO] Filtered closed/zero-sales stores — removed 9 rows, 4991 remaining
+[2026-03-14 13:40:14,129] [preprocessing.closed_store_filter] [INFO] Filtered closed/zero-sales stores — removed 9 rows, 4991 remaining
+[2026-03-14 13:40:14,132] [preprocessing.closed_store_filter] [INFO] Filtered closed/zero-sales stores — removed 9 rows, 4991 remaining
+[2026-03-14 13:40:14,136] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
+[2026-03-14 13:40:14,142] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
+[2026-03-14 13:40:14,146] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
+[2026-03-14 13:40:14,149] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64

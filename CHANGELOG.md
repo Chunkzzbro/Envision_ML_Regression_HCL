@@ -11,3 +11,9 @@ Initial project structure
 - Added src/ingestion/merge_datasets.py — dataset merger (left join on Store)
 - Added tests/test_ingestion.py — 12 unit tests (all passing)
 - Generated data/interim/merged_data.csv (1,017,209 rows x 18 columns)
+
+## v0.3 — Sprint 2: Data Preprocessing
+- Added src/preprocessing/missing_value_handler.py — null imputation
+- Added src/preprocessing/closed_store_filter.py — removes closed/zero-sales rows
+- Added src/preprocessing/categorical_encoding.py — integer encoding for categoricals
+- Added tests/test_preprocessing.py — 9 unit tests (all passing)

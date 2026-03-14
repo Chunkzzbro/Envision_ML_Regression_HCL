@@ -1,7 +1,7 @@
 # Project Task Tracker
 
 Current Sprint
-Sprint 2 — Data Preprocessing
+Sprint 3 — Exploratory Data Analysis
 
 Completed
 - Project environment setup
@@ -11,12 +11,16 @@ Completed
   - Merged datasets on Store column (1,017,209 rows, 18 columns)
   - Output saved to data/interim/merged_data.csv
   - Unit tests passed (12/12)
+- Sprint 2 — Data Preprocessing
+  - Missing value imputation (CompetitionDistance, Promo2, CompetitionOpenSince)
+  - Closed/zero-sales store filtering
+  - Categorical encoding (StateHoliday, StoreType, Assortment)
+  - Unit tests passed (9/9)
 
 In Progress
-- Data preprocessing module
+- Exploratory data analysis
 
 Next Tasks
-- Handle missing values
-- Remove closed store entries
-- Encode categorical variables
-- Normalize numerical features
+- Sales distribution analysis
+- Seasonality analysis
+- Promotion impact analysis
