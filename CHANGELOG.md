@@ -34,3 +34,11 @@ Initial project structure
 - Added src/feature_selection/correlation_analysis.py — heatmap, top correlations, high-corr drop
 - Added src/feature_selection/vif_analysis.py — VIF calculation, high-VIF drop
 - Added tests/test_feature_selection.py — 6 unit tests (all passing)
+
+## v0.6 — Sprint 6: Model Training
+- Added src/models/linear_regression.py — baseline (R2=0.21)
+- Added src/models/random_forest.py — tree ensemble (R2=0.77)
+- Added src/models/xgboost_model.py — gradient boosting (R2=0.91)
+- Added src/models/lightgbm_model.py — leaf-wise boosting (R2=0.81)
+- Added tests/test_models.py — 8 unit tests (all passing)
+- Generated data/processed/model_comparison.csv

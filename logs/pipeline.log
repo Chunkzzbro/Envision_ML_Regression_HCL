@@ -245,3 +245,65 @@
 [2026-03-14 14:03:20,607] [feature_selection.vif] [INFO] VIF calculated for 24 features — max VIF: inf (DayOfWeek)
 [2026-03-14 14:03:20,668] [feature_selection.vif] [INFO] VIF calculated for 24 features — max VIF: inf (DayOfWeek)
 [2026-03-14 14:03:20,671] [feature_selection.vif] [INFO] Dropping 4 features with VIF > 10.0: ['DayOfWeek', 'Day', 'Promo2', 'Promo2SinceYear']
+[2026-03-14 14:06:08,888] [ingestion.load_sales_data] [INFO] Loading sales data from c:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\train.csv
+[2026-03-14 14:06:09,828] [ingestion.load_sales_data] [INFO] Sales data loaded successfully — 1017209 rows, 9 columns
+[2026-03-14 14:06:10,593] [ingestion.load_store_data] [INFO] Loading store metadata from c:\Users\NEO\Desktop\HCL Hackathon - Envision\data\raw\store.csv
+[2026-03-14 14:06:10,602] [ingestion.load_store_data] [INFO] Store data loaded successfully — 1115 rows, 10 columns
+[2026-03-14 14:06:11,769] [ingestion.merge_datasets] [INFO] Merging datasets — sales: 1017209 rows, store: 1115 rows
+[2026-03-14 14:06:11,984] [ingestion.merge_datasets] [INFO] Merge complete — 1017209 rows, 18 columns
+[2026-03-14 14:06:16,661] [ingestion.merge_datasets] [INFO] Merged dataset saved to c:\Users\NEO\Desktop\HCL Hackathon - Envision\data\interim\merged_data.csv
+[2026-03-14 14:06:16,863] [ingestion.load_sales_data] [INFO] Loading sales data from nonexistent_file.csv
+[2026-03-14 14:06:16,864] [ingestion.load_sales_data] [ERROR] Sales data file not found: nonexistent_file.csv
+[2026-03-14 14:06:16,867] [ingestion.load_store_data] [INFO] Loading store metadata from nonexistent_file.csv
+[2026-03-14 14:06:16,868] [ingestion.load_store_data] [ERROR] Store data file not found: nonexistent_file.csv
+[2026-03-14 14:06:17,132] [preprocessing.missing_values] [INFO] Handling missing values — shape: (1017209, 18)
+[2026-03-14 14:06:17,481] [preprocessing.missing_values] [INFO] Missing values handled — remaining nulls: 0
+[2026-03-14 14:06:18,011] [preprocessing.closed_store_filter] [INFO] Filtered closed/zero-sales stores — removed 172871 rows, 844338 remaining
+[2026-03-14 14:06:18,218] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
+[2026-03-14 14:06:18,400] [eda.sales_distribution] [INFO] Generating sales distribution plot
+[2026-03-14 14:06:18,827] [eda.sales_distribution] [INFO] Sales stats: mean=6956.0, median=6369.0, std=3103.8
+[2026-03-14 14:06:19,104] [eda.seasonality] [INFO] Analyzing seasonality patterns
+[2026-03-14 14:06:20,064] [eda.promotion] [INFO] Analyzing promotion impact
+[2026-03-14 14:06:20,347] [eda.promotion] [INFO] Promo lift: 38.8% (promo_avg=8228.7, no_promo_avg=5929.8)
+[2026-03-14 14:06:20,916] [features.date] [INFO] Date features extracted — added Year, Month, Day, WeekOfYear, IsWeekend, IsMonthStart, IsMonthEnd
+[2026-03-14 14:06:28,820] [features.promotion] [INFO] Promotion features extracted — Promo2Active, PromoCombo
+[2026-03-14 14:06:29,797] [features.competition] [INFO] Competition features extracted — CompetitionOpen (months), CompetitionDistanceLog
+[2026-03-14 14:06:33,434] [feature_selection.correlation] [INFO] Correlation matrix computed — 27 features
+[2026-03-14 14:06:34,892] [feature_selection.correlation] [INFO] Correlation matrix computed — 27 features
+[2026-03-14 14:06:34,901] [feature_selection.correlation] [INFO] Top 10 correlations with Sales: ['Customers', 'Promo', 'PromoCombo', 'DayOfWeek', 'IsWeekend', 'Promo2SinceYear', 'Promo2', 'Assortment', 'CompetitionDistanceLog', 'WeekOfYear']
+[2026-03-14 14:06:36,295] [feature_selection.correlation] [INFO] Correlation matrix computed — 27 features
+[2026-03-14 14:06:38,086] [feature_selection.correlation] [INFO] Dropping 2 highly correlated features (threshold=0.95): ['Promo2SinceYear', 'WeekOfYear']
+[2026-03-14 14:07:05,600] [feature_selection.vif] [INFO] VIF calculated for 26 features — max VIF: inf (Promo)
+[2026-03-14 14:07:31,947] [feature_selection.vif] [INFO] VIF calculated for 26 features — max VIF: inf (Promo)
+[2026-03-14 14:07:31,981] [feature_selection.vif] [INFO] Dropping 7 features with VIF > 10.0: ['Promo', 'Promo2Active', 'PromoCombo', 'Promo2', 'Promo2SinceYear', 'Month', 'WeekOfYear']
+[2026-03-14 14:13:16,859] [feature_selection.correlation] [INFO] Correlation matrix computed — 27 features
+[2026-03-14 14:13:18,548] [feature_selection.correlation] [INFO] Correlation matrix computed — 27 features
+[2026-03-14 14:13:18,614] [feature_selection.correlation] [INFO] Top 10 correlations with Sales: ['Customers', 'Promo', 'PromoCombo', 'DayOfWeek', 'IsWeekend', 'Promo2SinceYear', 'Promo2', 'Assortment', 'CompetitionDistanceLog', 'WeekOfYear']
+[2026-03-14 14:13:20,586] [feature_selection.correlation] [INFO] Correlation matrix computed — 27 features
+[2026-03-14 14:13:24,254] [feature_selection.correlation] [INFO] Dropping 2 highly correlated features (threshold=0.95): ['Promo2SinceYear', 'WeekOfYear']
+[2026-03-14 14:23:54,525] [preprocessing.missing_values] [INFO] Handling missing values — shape: (5000, 18)
+[2026-03-14 14:23:54,533] [preprocessing.missing_values] [INFO] Missing values handled — remaining nulls: 0
+[2026-03-14 14:23:54,539] [preprocessing.closed_store_filter] [INFO] Filtered closed/zero-sales stores — removed 9 rows, 4991 remaining
+[2026-03-14 14:23:54,541] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
+[2026-03-14 14:23:54,551] [features.date] [INFO] Date features extracted — added Year, Month, Day, WeekOfYear, IsWeekend, IsMonthStart, IsMonthEnd
+[2026-03-14 14:23:54,601] [features.promotion] [INFO] Promotion features extracted — Promo2Active, PromoCombo
+[2026-03-14 14:23:54,611] [features.competition] [INFO] Competition features extracted — CompetitionOpen (months), CompetitionDistanceLog
+[2026-03-14 14:23:54,662] [models.linear_regression] [INFO] Linear Regression — RMSE=2690.6, MAE=2057.9, R2=0.1038, RMSPE=0.3593
+[2026-03-14 14:23:54,685] [models.linear_regression] [INFO] Linear Regression — RMSE=2690.6, MAE=2057.9, R2=0.1038, RMSPE=0.3593
+[2026-03-14 14:23:55,142] [models.random_forest] [INFO] Random Forest — RMSE=1920.2, MAE=1397.7, R2=0.5436, RMSPE=0.2422
+[2026-03-14 14:23:55,554] [models.random_forest] [INFO] Random Forest — RMSE=1920.2, MAE=1397.7, R2=0.5436, RMSPE=0.2422
+[2026-03-14 14:23:56,148] [models.xgboost] [INFO] XGBoost — RMSE=1268.7, MAE=940.7, R2=0.8008, RMSPE=0.1554
+[2026-03-14 14:23:56,654] [models.xgboost] [INFO] XGBoost — RMSE=1268.7, MAE=940.7, R2=0.8008, RMSPE=0.1554
+[2026-03-14 14:23:56,926] [models.lightgbm] [INFO] LightGBM — RMSE=1478.6, MAE=1109.2, R2=0.7294, RMSPE=0.1905
+[2026-03-14 14:23:57,239] [models.lightgbm] [INFO] LightGBM — RMSE=1478.6, MAE=1109.2, R2=0.7294, RMSPE=0.1905
+[2026-03-14 14:24:18,093] [preprocessing.missing_values] [INFO] Handling missing values — shape: (1017209, 18)
+[2026-03-14 14:24:18,503] [preprocessing.missing_values] [INFO] Missing values handled — remaining nulls: 0
+[2026-03-14 14:24:18,720] [preprocessing.closed_store_filter] [INFO] Filtered closed/zero-sales stores — removed 172871 rows, 844338 remaining
+[2026-03-14 14:24:18,935] [preprocessing.categorical_encoding] [INFO] Categorical encoding complete — dtypes: StateHoliday=int64, StoreType=int64, Assortment=int64
+[2026-03-14 14:24:19,330] [features.date] [INFO] Date features extracted — added Year, Month, Day, WeekOfYear, IsWeekend, IsMonthStart, IsMonthEnd
+[2026-03-14 14:24:26,420] [features.promotion] [INFO] Promotion features extracted — Promo2Active, PromoCombo
+[2026-03-14 14:24:27,317] [features.competition] [INFO] Competition features extracted — CompetitionOpen (months), CompetitionDistanceLog
+[2026-03-14 14:24:28,611] [models.linear_regression] [INFO] Linear Regression — RMSE=2761.6, MAE=2012.7, R2=0.2097, RMSPE=0.5041
+[2026-03-14 14:28:01,035] [models.random_forest] [INFO] Random Forest — RMSE=1481.9, MAE=1037.8, R2=0.7724, RMSPE=0.2565
+[2026-03-14 14:28:16,211] [models.xgboost] [INFO] XGBoost — RMSE=957.6, MAE=673.5, R2=0.9050, RMSPE=0.1699
+[2026-03-14 14:28:25,345] [models.lightgbm] [INFO] LightGBM — RMSE=1361.1, MAE=980.7, R2=0.8080, RMSPE=0.2450

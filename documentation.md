@@ -100,3 +100,20 @@ Sales = 5400
 - Auto-drop features with inter-correlation > 0.95
 - VIF calculation via OLS regression, auto-drop features with VIF > 10
 - All 6 unit tests passing
+
+## Sprint 6 — Model Training
+
+### Files Modified
+- src/models/linear_regression.py, random_forest.py, xgboost_model.py, lightgbm_model.py
+- tests/test_models.py — 8 unit tests
+- data/processed/model_comparison.csv
+
+### Results (844,338 rows, 26 features, 80/20 split)
+| Model             | RMSE    | MAE     | R2     | RMSPE  |
+|-------------------|---------|---------|--------|--------|
+| Linear Regression | 2761.6  | 2012.7  | 0.2097 | 0.5041 |
+| Random Forest     | 1481.9  | 1037.8  | 0.7724 | 0.2565 |
+| XGBoost           |  957.6  |  673.5  | 0.9050 | 0.1699 |
+| LightGBM          | 1361.1  |  980.7  | 0.8080 | 0.2450 |
+
+Best performer: XGBoost (R2=0.91, RMSPE=0.17)
